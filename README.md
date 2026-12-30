@@ -1,6 +1,6 @@
 # Networks
 # Wi-Fi Networking & Repeater Engineering: The 70% Guide
-hello ill share with you the reference that mede me understand many concepts ofNetworks very nicely
+hello ill share with you the reference that mede me understand many concepts of Networks very nicely like i did.
 it s A practical, plain-English guide to understanding how routers, Wi-Fi repeaters, radio waves, and local admin panels actually work together—built around a real-world teardown and analysis of the **TP-Link TL-WA850RE**.
 
 > **The 70% Goal:** Instead of drowning in dense IEEE specifications, this repository focuses on the core 70% of concepts that explain 90% of real-world home and embedded networking behavior—from electromagnetic waves in the air down to C logic and browser-to-router HTTP requests.
