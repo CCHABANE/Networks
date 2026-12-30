@@ -162,3 +162,11 @@ $$\lambda = \frac{c}{f}$$
 2.4 GHz: $\lambda \approx 12.5\text{ cm}$ (longer wave).
 5 GHz: $\lambda \approx 6.0\text{ cm}$ (medium wave).
 6 GHz: $\lambda \approx 5.0\text{ cm}$ (shorter wave).
+
+<img width="1774" height="887" alt="2" src="https://github.com/user-attachments/assets/6bbcdcb9-9810-42c0-b75b-f3f3a6a5f7a8" />
+
+
+The Fundamental Trade-Off (Path Loss)
+Engineers use Free-Space Path Loss (FSPL) to see why higher frequencies drop faster even in empty air:
+
+$$\text{FSPL (dB)} = 20\log_{10}(d) + 20\log_{10}(f) + 20\log_{10}\!\left(\frac{4\pi}{c}\right)$$
