@@ -158,6 +158,7 @@ Software stored inside the device that controls its hardware and network operati
 
 2. Radio Physics & Frequency Bands: 2.4 GHz, 5 GHz, and 6 GHz:
 Wi-Fi travels as electromagnetic waves oscillating billions of times per second (GHz). The speed of light c = 3*10^8 m/s, links frequency ($f$) and wavelength ($\lambda$)
-$$\lambda = \frac{c}{f}$$2.4 GHz: $\lambda \approx 12.5\text{ cm}$ (longer wave).
+$$\lambda = \frac{c}{f}$$
+2.4 GHz: $\lambda \approx 12.5\text{ cm}$ (longer wave).
 5 GHz: $\lambda \approx 6.0\text{ cm}$ (medium wave).
 6 GHz: $\lambda \approx 5.0\text{ cm}$ (shorter wave).
